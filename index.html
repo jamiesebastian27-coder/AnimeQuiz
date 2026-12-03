@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Quiz - Kirby</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="quiz-card">
+
+        <p>⭐ Trivia de Kirby ⭐</p>
+
+        <h1>Anime Quiz</h1>
+
+        <p class="score">
+            Puntos: <span id="puntos">0</span> / 100
+        </p>
+
+        <h3 id="numeroPregunta">Pregunta 1 de 2</h3>
+
+        <h2 id="pregunta">
+            ¿Cómo se llama el protagonista del anime Kirby: Right Back at Ya!?
+        </h2>
+
+        <div id="opciones">
+
+            <button onclick="verificarRespuesta(this.value)" value="Mario">
+                Mario
+            </button>
+
+            <button onclick="verificarRespuesta(this.value)" value="Kirby">
+                Kirby
+            </button>
+
+            <button onclick="verificarRespuesta(this.value)" value="Sonic">
+                Sonic
+            </button>
+
+            <button onclick="verificarRespuesta(this.value)" value="Pikachu">
+                Pikachu
+            </button>
+
+        </div>
+
+        <p id="resultado"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

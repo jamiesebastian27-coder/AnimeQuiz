@@ -1,0 +1,161 @@
+
+* {
+    box-sizing: border-box;
+}
+
+/* Fondo de Kirby */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg, #ff99cc, #ffd6e8, #d8c4ff
+    );
+
+    color: #503268;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* Tarjeta del juego */
+
+.quiz-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    text-align: center;
+    background: #fff5fa;
+    border: 5px solid #ffc83d;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px #0003;
+}
+
+/* Titulos */
+
+h1 {
+    font-size: 55px;
+    color: #ef4d85;
+    text-shadow: 3px 3px #ffc83d;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+h3 {
+    color: #9262b9;
+}
+
+/* Contador de puntos */
+
+.score {
+    display: inline-block;
+    background: #fff0a8;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #ffc83d;
+}
+
+/* Opciones */
+
+#opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Botones */
+
+button {
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #ef4d85;
+    color: white;
+    border: 3px solid white;
+    border-radius: 15px;
+    box-shadow: 0 5px #b93665;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ff86aa;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:only-child {
+    grid-column: 1 / -1;
+}
+
+/* Resultado final */
+
+#resultado {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* Confeti */
+
+.confeti {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 15px;
+    z-index: 10;
+    pointer-events: none;
+    animation: caer 3s linear forwards;
+}
+
+/* Objetos que caen */
+
+.estrella {
+    position: fixed;
+    top: -40px;
+    font-size: 28px;
+    pointer-events: none;
+    animation: caer 8s linear forwards;
+}
+
+/* Animacion de caida */
+
+@keyframes caer {
+
+    from {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(115vh) rotate(360deg);
+    }
+
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 500px) {
+
+    #opciones {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+}
